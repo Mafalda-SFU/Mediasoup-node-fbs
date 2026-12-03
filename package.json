@@ -1,6 +1,6 @@
 {
   "name": "@mafalda-sfu/mediasoup-node-fbs",
-  "version": "3.32.2",
+  "version": "3.33.0",
   "description": "Node.js flatbuffers extracted from Mediasoup",
   "exports": {
     "./*": "./lib/fbs/*.js"
@@ -19,9 +19,9 @@
   "author": "Jesús Leganés-Combarro 'piranna' (https://piranna.github.io)",
   "license": "ISC",
   "devDependencies": {
-    "@types/node": "^22.20.5",
-    "mediasoup": "^3.32.2",
-    "tar-stream": "^3.2.2"
+    "@types/node": "^22.20.7",
+    "mediasoup": "^3.33.0",
+    "tar-stream": "^3.3.0"
   },
   "main": "index.js",
   "directories": {
